@@ -12,7 +12,7 @@ require __DIR__  . '/path/to/sdk/src/autoload.php';
 ```
 
 # Next Step
-[[Add-Settings-Configuration]]
+[[Add Settings Configuration]]
 
 ### Example usage.
 Once settings.ini file is in place, proceed with the following.
