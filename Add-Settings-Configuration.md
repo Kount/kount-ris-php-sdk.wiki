@@ -13,12 +13,12 @@ following path:
 ##### Set the following keys to the desired values:
 
 ```php
-  MERCHANT_ID=
-  URL=
-  LOGGER=
-  SIMPLE_LOG_LEVEL=
-  SIMPLE_LOG_FILE=
-  SIMPLE_LOG_PATH=
+  MERCHANT_ID= "999666"
+  URL= "https://risk.test.kount.net"
+  LOGGER="SIMPLE"
+  SIMPLE_LOG_LEVEL="DEBUG"
+  SIMPLE_LOG_FILE="Kount-Ris-PHP.log"
+  SIMPLE_LOG_PATH="C:\logs"
   PEM_CERTIFICATE=
   PEM_KEY_FILE=
   PEM_PASS_PHRASE=
