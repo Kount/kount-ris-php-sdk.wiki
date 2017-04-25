@@ -7,3 +7,5 @@
 
 **Using Our SDK**
 1. [[ Making Your First Call | Making-First-Call ]]
+2. [[ Add settings Configuration | Add-Settings-Configuration ]]
+
