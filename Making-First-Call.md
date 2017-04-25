@@ -18,8 +18,8 @@ following path:
 
 ```php
  sdkphp/
-       src/
-           settings.ini
+   --src/
+      --settings.ini
 ```
 
 
