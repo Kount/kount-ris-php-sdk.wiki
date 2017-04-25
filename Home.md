@@ -7,3 +7,10 @@ Our **Kount-PHP-SDK Page** includes all documentation related to PHP SDK. Everyt
 ## First Step
 
 - [[ Installing the SDK  | Installation ]]
+
+## Latest Updates
+- News about latest changes added to the SDK.
+
+## Quick Links
+- Link here
+
