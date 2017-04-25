@@ -38,3 +38,6 @@ following path:
 - PEM_KEY_FILE: Full path name of the file containing private SSL key.
 - PEM_PASS_PHRASE: Secret passphrase required to use private SSL key.
 - API_KEY: API authentication token. Use in favor of deprecated certificates for authentication.
+
+# Next Step
+[[ Example Usage ]]
