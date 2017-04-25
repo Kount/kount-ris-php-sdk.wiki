@@ -9,7 +9,9 @@ Our **Kount-PHP-SDK Page** includes all documentation related to PHP SDK. Everyt
 - [[ Installing the SDK  | Installation ]]
 
 ## Latest Updates
-- News about latest changes added to the SDK.
+- Version 6.5.0, MM/DD/YY
+* SALT phrase configurable as a settings variable
+
 
 ## Quick Links
 - Link here
