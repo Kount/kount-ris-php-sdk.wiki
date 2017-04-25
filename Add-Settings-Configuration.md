@@ -1,4 +1,4 @@
-### Provide proper configuration settings.
+### Provide proper configuration settings
 The file settings.ini contains basic configuration for the Kount RIS PHP SDK.
 Please make sure to set all the values appropriately before attempting to make
 a RIS request. The file is located in the zip SDK package hierarchy at the
