@@ -16,5 +16,9 @@ Please make sure to set all the values appropriately before attempting to make
 a RIS request. The file is located in the zip SDK package hierarchy at the
 following path:
 
+`-- sdkphp/
+      `-- src/
+          `-- settings.ini
+
 
 
