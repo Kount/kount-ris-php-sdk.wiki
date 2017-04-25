@@ -10,3 +10,5 @@ Instructions on how to install Kount PHP SDK with Composer.
     $ mkdir project
     $ cd project
     ```
+
+3. TODO(will be able to fill this in once I enable the installation with Composer)
