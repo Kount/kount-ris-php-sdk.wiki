@@ -17,9 +17,9 @@ a RIS request. The file is located in the zip SDK package hierarchy at the
 following path:
 
 ```php
-`-- sdkphp/
-      `-- src/
-          `-- settings.ini
+ sdkphp/
+       src/
+           settings.ini
 ```
 
 
