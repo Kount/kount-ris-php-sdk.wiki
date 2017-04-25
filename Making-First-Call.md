@@ -52,4 +52,12 @@ following path:
 - API_KEY: API authentication token. Use in favor of deprecated certificates for authentication.
 
 3. Example usage.
+Once settings.ini file is in place, proceed with the following.
 
+1. Wrap the code inside of a try-catch block.
+2. Create a Kount_Ris_Request_Inquiry object or Kount_Ris_Request_Update object depending on if you are sending an initial 
+   request or updating a previous transaction.
+3. Call the setters required for the inquiry or update mode (Q is the default for inquiries and U is the default for 
+   updates).
+4. Call getResponse() on the inquiry or update object. A populated Kount.Ris.Response object will be returned. The 
+   Kount_Ris_Response object has many getters for using the RIS data.
