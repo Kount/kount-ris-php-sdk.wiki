@@ -10,7 +10,7 @@ Our **Kount-PHP-SDK Page** includes all documentation related to PHP SDK. Everyt
 
 ## Latest Updates
 - Version 6.5.0, MM/DD/YY
-* SALT phrase configurable as a settings variable
+   - SALT phrase configurable as a settings variable
 
 
 ## Quick Links
