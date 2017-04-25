@@ -22,7 +22,7 @@ following path:
       --settings.ini
 ```
 
-#### Set the following keys to the desired values:
+##### Set the following keys to the desired values:
 
 ```php
   MERCHANT_ID=
