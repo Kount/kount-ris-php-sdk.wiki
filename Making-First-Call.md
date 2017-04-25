@@ -22,6 +22,19 @@ following path:
       --settings.ini
 ```
 
+### Set the following keys to the desired values:
+
+```php
+MERCHANT_ID=
+  URL=
+  LOGGER=
+  SIMPLE_LOG_LEVEL=
+  SIMPLE_LOG_FILE=
+  SIMPLE_LOG_PATH=
+  PEM_CERTIFICATE=
+  PEM_KEY_FILE=
+  PEM_PASS_PHRASE=
+```
 
 
 
