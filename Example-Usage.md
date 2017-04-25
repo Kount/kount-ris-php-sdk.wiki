@@ -1,4 +1,3 @@
-### Example usage.
 Once settings.ini file is in place, proceed with the following.
 1. Wrap the code inside of a try-catch block.
 2. Create a Kount_Ris_Request_Inquiry object or Kount_Ris_Request_Update object depending on if you are sending an initial 
