@@ -1,7 +1,7 @@
 If you do not want to use composer, you can grab the SDK zip that contains Kount PHP SDK with all its dependencies with it.
 
 ## Instructions 
-1. Download latest/desired release zip file starting with `Kount-PHP-SDK-*.zip` from ** Releases Section(Link here to release section) **
+1. Download latest/desired release zip file starting with `Kount-PHP-SDK-*.zip` from **Releases Section(Link here to release section)**
 2.Go to your project directory. If you do not have one, just create a directory and `cd` in.
 
 ```sh
