@@ -2,3 +2,11 @@
 
 ## Instructions
 Instructions on how to install Kount PHP SDK with Composer.
+
+1. Download [Composer](https://getcomposer.org/download/) if not already installed.
+2. Go to your project directory. If you do not have one, just create a directory and `cd` in.
+
+    ```sh
+    $ mkdir project
+    $ cd project
+    ```
