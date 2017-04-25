@@ -7,9 +7,7 @@ Once you have completed the [[Installation]], we could make the first call. To w
 <?php
 // 1. Autoload the SDK Package. This will include all the files and classes to your autoloader
 // Used for composer based installation
-require __DIR__  . '/vendor/autoload.php';
-// Use below for direct download installation
-// require __DIR__  . '/PayPal-PHP-SDK/autoload.php';
+require __DIR__  . '/path/to/sdk/src/autoload.php';
 ```
 
 
