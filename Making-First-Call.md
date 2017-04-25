@@ -10,5 +10,11 @@ Once you have completed the [[Installation]], we could make the first call. To w
 require __DIR__  . '/path/to/sdk/src/autoload.php';
 ```
 
+2. Provide proper configuration settings.
+The file settings.ini contains basic configuration for the Kount RIS PHP SDK.
+Please make sure to set all the values appropriately before attempting to make
+a RIS request. The file is located in the zip SDK package hierarchy at the
+following path:
+
 
 
