@@ -11,5 +11,5 @@ This will include all files and classes to your autoloader. This SDK provides an
 require __DIR__  . '/path/to/sdk/src/autoload.php';
 ```
 
-# Next Step
-[[Add Settings Configuration]]
+## Next Step
+- [[Add Settings Configuration]]
