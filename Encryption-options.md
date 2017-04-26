@@ -1,0 +1,2 @@
+When using the Kount SDK all credit card information, by default, uses the KHASH encryption method
+where the credit card information is irreversibly hashed prior to transmission from the merchant to Kount.
