@@ -1,0 +1,1 @@
+Here are all the payment types supported by the Kount RIS PHP SDK.
