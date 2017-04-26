@@ -27,3 +27,9 @@ Our **Kount-PHP-SDK Page** includes all documentation related to PHP SDK. Everyt
 ## Quick Links
 - Link here //TODO
 
+## Other Kount RIS SDK implementations
+Kount gives developers the ability to use the SDK on various platforms and different programming languages. Currently, alongside Java, .NET and PHP are supported.
+* [[.NET source code repository and wiki|https://github.com/Kount/kount-ris-dotnet-sdk]]
+* [[PHP source code repository and wiki|https://github.com/Kount/kount-ris-php-sdk]]
+
+An [[SDK version for Python|https://github.com/Kount/kount-ris-python-sdk]] (2.7 and 3+) is still under development.
