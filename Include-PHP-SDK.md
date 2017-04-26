@@ -11,7 +11,7 @@ This will include all files and classes to your autoloader. This SDK provides an
 require __DIR__  . '/vendor/autoload.php';
 
 // Use below for direct download installation
-// require __DIR__  . '/PayPal-PHP-SDK/autoload.php';
+// require __DIR__  . '/path-to-Kount-PHP-SDK/autoload.php';
 ```
 
 ## Next Step
