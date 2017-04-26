@@ -22,19 +22,9 @@ The following is sample code that illustrates these steps:
   try {
     $inquiry = new Kount_Ris_Request_Inquiry();
 
-    $inquiry->setSessionId('fakesessionid');
-    // Go to the API_ENDPOINT https://api.kount.net/rpc/support/payments.html to see the
-    // current list of accepted payment types
-    // Send a credit card payment
+    $inquiry->setSessionId('session-id-max-32-chars');
     $inquiry->setPayment('CARD', '4111111111111111');
-    //
-    // The following examples are deprecated and the above example should be preferred.
-    // credit card payment $inquiry->setCardPayment('4111111111111111');
-    // PayPal payment: $inquiry->setPaypalPayment("testingpaypal111111");
-    // check payment: $inquiry->setCheckPayment("123456789");
-    // Google payment: $inquiry->setGooglePayment("123456789012345");
-    // BillMeLater payment: $inquiry->setBillMeLaterPayment("1234567890123456");
-    // no payment (for example, a trial sign up): $inquiry->setNoPayment();
+   
     $inquiry->setTotal(500);
     $inquiry->setEmail('test@kount.com');
     $inquiry->setIpAddress('192.168.0.21');
