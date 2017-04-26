@@ -13,3 +13,5 @@
 
 **Advanced documentation**
 * [[ Documentation | Documentation ]]
+   * [[ Request types | Request types]]
+
