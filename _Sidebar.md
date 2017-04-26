@@ -7,7 +7,7 @@
     * [[ Direct Download | Installation-Direct-Download ]]
 
 **Using Our SDK**
-* [[ Making Your First Call | Making-First-Call ]]
+* [[ Include PHP SDK | Including-SDK ]]
 * [[ Add settings Configuration | Add-Settings-Configuration ]]
 * [[ Example Usage | Example-Usage ]]
 
