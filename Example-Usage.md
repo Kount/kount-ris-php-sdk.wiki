@@ -62,30 +62,9 @@ The following is sample code that illustrates these steps:
     $score = $response->getScore();
     $auto = $response->getAuto();
 
-
   } catch (Exception $e) {
     print_r($e);
     // handle exception
   }
 
-  // Minimal RIS update example:
-  try {
-    $update = new Kount_Ris_Request_Update();
-    $update->setSessionId('fakesessionid');
-    $update->setTransactionId($response->getTransactionId());
-    $update->setMack('Y');
-    $update->setAuth('A');
-    // additional optional setters...
-
-    $response = $update->getResponse();
-
-    print $response;
-
-    $score = $response->getScore();
-    $auto = $response->getAuto();
-    // additional getters etc...
-  } catch (Exception $e) {
-    print $e;
-    // handle exception
-  }
 ```
