@@ -22,4 +22,4 @@ There are two major `Request` types: `Inquiry` and `Update`. Their handling by t
 
 
 ## Next Step
-- [[ Example Usage ]]
+- [[ List of Payment types ]]
