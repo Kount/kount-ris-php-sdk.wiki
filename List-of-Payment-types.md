@@ -17,4 +17,4 @@ This is a current list of accepted payment types, with a brief description and t
 
 
 ## Next Step
-- [[ Example Usage ]]
+- [[ Encryption options ]]
