@@ -21,25 +21,3 @@ There are two major `Request` types: `Inquiry` and `Update`. Their handling by t
 | `X`           | `UpdateMode.WITH_RESPONSE` | Sends the update event and RIS service returns a status response |
 
 
-### Mandatory parameters
-
-| Parameter name | Setter                      | `Q`                | `P`                | `W`                | `J`                | `U`                | `X`                |
-|:--------------:|:----------------------------|:------------------:|:------------------:|:------------------:|:------------------:|:------------------:|:------------------:|
-| `MODE`         | `setMode`                   | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | 
-| `VERS`         | `setVersion`                | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
-| `MERC`         | `setMerchantId`             | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
-| `SITE`         | `setWebsite`                | :white_check_mark: | :white_check_mark: | :white_check_mark: |                    |                    |                    |
-| `SESS`         | `setSessionId`              | :white_check_mark: | :white_check_mark: | :white_check_mark: |                    | :white_check_mark: | :white_check_mark: |
-| `CURR`         | `setCurrency`               | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |                    |                    |
-| `TOTL`         | `setTotl`                   | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |                    |                    |
-| `CUSTOMER_ID`  | `setKcCustomerId`           |                    |                    | :white_check_mark: | :white_check_mark: |                    |                    |
-| `PTYP`         |                             | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |                    |                    |
-| `IPAD`         | `setIpAddress`              | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |                    |                    |
-| `MACK`         | `setMerchantAcknowledgment` | :white_check_mark: | :white_check_mark: | :white_check_mark: |                    | :white_check_mark: | :white_check_mark: |
-| `TRAN`         | `setTransactionId`          |                    |                    |                    |                    | :white_check_mark: | :white_check_mark: |
-| `PROD_TYPE`    | :warning:            | :white_check_mark: | :white_check_mark: | :white_check_mark: |                    |                    |                    |
-| `PROD_ITEM`    | :warning:            | :white_check_mark: | :white_check_mark: | :white_check_mark: |                    |                    |                    |
-| `PROD_QUANT`   | :warning:            | :white_check_mark: | :white_check_mark: | :white_check_mark: |                    |                    |                    |
-| `PROD_PRICE`   | :warning:            | :white_check_mark: | :white_check_mark: | :white_check_mark: |                    |                    |                    |
-| `ANID`         | `setAnid`                   |                    | :white_check_mark: |                    |                    |                    |                    |
----
