@@ -4,7 +4,7 @@ Here we discuss the request types supported by the Kount RIS PHP SDK and mandato
 
 There are two major `Request` types: `Inquiry` and `Update`. Their handling by the RIS service can be configured by setting the `MODE` parameter to the correct value.
 
-`Inquiry` type should be used for initial registration of the purchase in the Kount system. It has four available values for the `MODE` parameter.
+**Inquiry** type should be used for initial registration of the purchase in the Kount system. It has four available values for the `MODE` parameter.
 
 | `Inquiry MODE` | SDK Constant                    | Description                                         |
 |:--------------:|:--------------------------------|:----------------------------------------------------|
@@ -13,7 +13,7 @@ There are two major `Request` types: `Inquiry` and `Update`. Their handling by t
 | `W`            | `InquiryMode.KC_FULL_INQUIRY_W` | Kount Central full inquiry with returned thresholds |
 | `J`            | `InquiryMode.KC_FULL_INQUIRY_J` | Kount Central fast inquiry with just thresholds     |
 
-`Update` type should be used whenever there are changes to a given order and the merchant wants them reflected into the Kount system. `Update` has two available values for the `MODE` parameter.
+**Update** type should be used whenever there are changes to a given order and the merchant wants them reflected into the Kount system. `Update` has two available values for the `MODE` parameter.
 
 | `Update MODE` | SDK Constant               | Description                                                      |
 |:-------------:|:---------------------------|:-----------------------------------------------------------------|
