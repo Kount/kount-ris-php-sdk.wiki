@@ -21,10 +21,9 @@ There are two major `Request` types: `Inquiry` and `Update`. Their handling by t
 | `X`           | `UpdateMode.WITH_RESPONSE` | Sends the update event and RIS service returns a status response |
 
 ### Optional parameters
+The Kount RIS PHP SDK provides a variety of  optional request parameters to increase the accuracy of the risk assessment.
 
-The Kount RIS Java SDK provides a huge number of optional request parameters to increase precision when making a decision about a given purchase / order.
-
-Only the most interesting parameters will be mentioned here. A comprehensive listing of all SDK-set parameters can be found on the javadoc pages for `Request`, `Inquiry`, and `Update` classes.
+Only a few of them will be mentioned in this section. Later you can find all of them in the phpdoc pages for `Request`, `Inquiry`, and `Update` classes.
 
 * `AUTH`: Authorization Status returned to merchant from processor. Acceptable values for the `AUTH` field are `A` for Authorized or `D` for Decline. In orders where `AUTH = A` will aggregate towards order velocity of the persona while orders where `AUTH = D` will decrement the velocity of the persona.
 * `AVST`: Address Verification System Street verification response returned to merchant from processor. Acceptable values are `M` for match, `N` for no-match, or `X` for unsupported or unavailable.
