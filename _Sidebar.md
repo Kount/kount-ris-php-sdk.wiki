@@ -3,6 +3,7 @@
 * [[ Home ]]
 * [[ SDK features]]
 * [[ Installation ]]
+    * [[ Requirements | Installation#Requirements ]]
     * [[ Composer | Installation-Composer ]]
     * [[ Direct Download | Installation-Direct-Download ]]
 
