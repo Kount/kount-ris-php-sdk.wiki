@@ -20,6 +20,16 @@ There are two major `Request` types: `Inquiry` and `Update`. Their handling by t
 | `U`           | `UpdateMode.NO_RESPONSE`   | Default update mode, only sends the update event                 |
 | `X`           | `UpdateMode.WITH_RESPONSE` | Sends the update event and RIS service returns a status response |
 
+## User-defined fields
+Kount provides a way for merchants to include additional information related to their business that may not be a standard field in Kount by creating user defined fields. UDFs are created in the Agent Web Console by browsing to the Fraud Control tab and clicking on User Defined Fields. Once you have defined the UDF in the AWC you will be able to pass this data into Kount via an array called UDF as key-value pairs where the label is the key and the data passed in is the value. The maximum number of UDFs that can be created is 500, and response time for evaluating transactions will degrade as more UDFs are added. There are four data types available for user defined fields.
+
+**Note:** labels can be up to 28 characters in length. UDF labels cannot begin with a number.
+| Attribute                         | Size  | Description                                        | Example                                    |
+|:----------------------------------|:-----:|:---------------------------------------------------|:-------------------------------------------|
+| `UDF[NUMERIC_LABEL] = value`      | 1-255 | Numbers, negative signs, and decimal points        | `UDF[FREQUENCY] = 107.9`                   |
+| `UDF[ALPHA_NUMERIC_LABEL = value` | 1-255 | Letters, numbers, or both                          | `UDF[COUPON] = BUY11`                      |
+| `UDF[DATE_LABEL] = value`         | 1-20  | Formatted as `YYYY-MM-DD` or `YYYY-MM-DD HH:MM:SS` | `UDF[FIRST_CONTACT] = 2017-04-25 17:12:30` |
+| `UDF[AMOUNT_LABEL] = value`       | 1-255 | Integers only, no decimal points, signs or symbols | `UDF[BALANCE] = 1100`                      |
 
 ## Next Step
 - [[ List of Payment types ]]
