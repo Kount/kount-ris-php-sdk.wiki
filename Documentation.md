@@ -3,5 +3,5 @@ In this section we will discuss SDK peculiarities in greater detail. Those inclu
 A couple of SDK-related tools also are worth mentioning. Those are instruments for client data collection, network and request troubleshooting.
 
 * [[ Request types | Request types ]] - all request types supported by the Kount RIS SDK and their designation.
-* [[ Supported payment types | Payment types]] - list of all of the supported payment types by Kount RIS PHP SDK.
+* [[ Supported payment types | List of Payment types]] - list of all of the supported payment types by Kount RIS PHP SDK.
 * [[ Supported payment encryption options | Encryption options]] - all supported payment encryption options by Kount RIS SDK PHP. 
