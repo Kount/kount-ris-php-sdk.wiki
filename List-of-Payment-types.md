@@ -15,3 +15,6 @@ This is a current list of accepted payment types, with a brief description and t
 | BLML_TYPE          | Payment Bill Me Later            | BLML    |
 | NONE_TYPE          | No payment                       | NONE    |
 
+
+## Next Step
+- [[ Example Usage ]]
