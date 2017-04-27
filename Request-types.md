@@ -21,3 +21,5 @@ There are two major `Request` types: `Inquiry` and `Update`. Their handling by t
 | `X`           | `UpdateMode.WITH_RESPONSE` | Sends the update event and RIS service returns a status response |
 
 
+## Next Step
+- [[ Example Usage ]]
