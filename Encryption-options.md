@@ -16,3 +16,10 @@ valid with PTYP=CARD.
 PTYP=CARD PENC=MASK  
 Output BIN + 10 capital “X” characters + Last 4 of credit card.  
 Example - 123456XXXXXXXXXX7890  
+
+**Note:** the “X” characters must all be capital “X”.
+ 
+**Important:** The above example value is just for purposes of illustration. The PTOK should be the same
+length as the original card number. You can use the card number with the first 6 and last 4 numerals
+present and the rest of the numbers in the card masked by “Xs” but the number of characters must be the
+same as those of the actual card number.
