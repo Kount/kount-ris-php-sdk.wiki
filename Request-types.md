@@ -1,4 +1,4 @@
-Here we discuss the request types supported by the Kount RIS PHP SDK and mandatory/optional parameters.
+Here we discuss the request types supported by the Kount RIS PHP SDK and required/optional parameters.
 
 ### Request types
 
