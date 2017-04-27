@@ -20,6 +20,8 @@ There are two major `Request` types: `Inquiry` and `Update`. Their handling by t
 | `U`           | `UpdateMode.NO_RESPONSE`   | Default update mode, only sends the update event                 |
 | `X`           | `UpdateMode.WITH_RESPONSE` | Sends the update event and RIS service returns a status response |
 
+### Required parameters
+
 ### Optional parameters
 The Kount RIS PHP SDK provides a variety of  optional request parameters to increase the accuracy of the risk assessment.
 
