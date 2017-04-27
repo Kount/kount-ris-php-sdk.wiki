@@ -2,7 +2,7 @@ Kount RIS PHP SDK supports multiple payment types and depending upon the payment
 
 ## Payment types
 
-This is a current list of accepted payment types.
+This is a current list of accepted payment types, with a brief description and their respective codes which are being used by the SDK.
 
 | Payment Type   | Description                          | Code    |
 |:--------------:|:-------------------------------------|:--------|
