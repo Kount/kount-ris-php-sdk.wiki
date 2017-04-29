@@ -1,4 +1,4 @@
-[[https://github.com/Kount/kount-ris-dotnet-sdk/wiki/images/logo_kount.png]]
+[[https://github.com/Kount/kount-ris-dotnet-sdk/wiki/images/logo_kount.png]]  
 **Welcome to the Kount RIS Java SDK wiki!**
 
 In this wiki, we will talk about installing, checking out samples, setting up different configurations, and more advanced settings in our SDK. This documentation is specific to SDK uses only.
