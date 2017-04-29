@@ -30,6 +30,30 @@ The following code examples demonstrate various ways to code for the data collec
  
 **DISCLAIMER:** All of the code presented in this document is for example purposes only. Any production implementation performed by the customer should follow all internal code quality standards of the customer’s organization including security review.
 
+*Session Creation Code example*
+<?php
+$sess = session_id();
+if (!$sess) {
+    // If the session hasn’t already been started, start it now and look up the id
+    session_start();
+    $sess = session_id();
+}
+// The session id is now available for use in the variable $sess
+// For more details and examples on working with sessions in PHP, see:
+// http://us2.php.net/manual/en/book.session.php
+// http://us2.php.net/session_start
+// http://us2.php.net/session_id
+?>
+ 
+*HTML iframe example*
+ 
+Requirements – The iframe has a minimum width=1 and height=1
+ 
+<iframe width=1 height=1 frameborder=0 scrolling=no src=https://MERCHANT_URL/logo.htm?
+    m=merchantId&s=sessionId>
+    <img width=1 height=1 src=https://MERCHANT_URL/logo.gif?m=merc...Id&s=sessionId>
+</iframe>
+
 ### Phone-to-Web order submissions
 
 When a merchant submits phone orders via the same web page interface as a customer, the data regarding the merchant’s device is being sent to Kount, not the customer’s device data. This will cause order linking to occur and in time will elevate the score of all orders associated with the persona.
