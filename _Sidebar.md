@@ -27,3 +27,4 @@
       * [[ Sample Code | Data-collector#sample-code ]]
       * [[ Phone to web order submissions| Data-collector#phone-to-web-order-submissions ]]
    * [[ Session related parameters | Session-related-parameters ]]
+* [[ Troubleshooting | Troubleshooting ]]
