@@ -21,3 +21,8 @@
    * [[ Supported payment types | List-of-Payment-types ]]
    * [[ Supported payment encryption options | Encryption-options ]]
    * [[ Data Collector | Data-collector ]]
+      * [[ Description | Data-collector#feature-description ]]
+      * [[ Requirements | Data-collector#requirements ]]
+      * [[ Sample Code | Data-collector#sample-code ]]
+      * [[ Phone to web order submissions| Data-collector#phone-to-web-order-submissions ]]
+
