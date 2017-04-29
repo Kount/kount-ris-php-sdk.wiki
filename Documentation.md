@@ -6,3 +6,4 @@ A couple of SDK-related tools also are worth mentioning. Those are instruments f
 * [[ Supported payment types | List of Payment types]] - list of all of the supported payment types by Kount RIS PHP SDK.
 * [[ Supported payment encryption options | Encryption options]] - all supported payment encryption options by Kount RIS SDK PHP. 
 * [[ Data Collector | Data-collector ]] 
+* [[ Session related parameters | Sess-related-params ]] 
