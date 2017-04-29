@@ -58,6 +58,28 @@ Requirements – The iframe has a minimum width=1 and height=1
 </iframe>
 ```
 
+**Server side code examples**
+
+logo.htm  
+```php
+<?php
+    $m=$_GET[’m’];
+    $s=$_GET[’s’];
+    header ("HTTP/1.1 302 Found");
+    header ("Location: https://COMPANY_SERVER_URL/logo.htm?m=$m&s=$s");
+?>
+```
+
+logo.gif  
+```php
+<?php
+    $m=$_GET[’m’];
+    $s=$_GET[’s’];
+    header ("HTTP/1.1 302 Found");
+    header ("Location: https://COMPANY_SERVER_URL/logo.htm?m=$m&s=$s");
+?>
+```
+
 ### Phone-to-Web order submissions
 
 When a merchant submits phone orders via the same web page interface as a customer, the data regarding the merchant’s device is being sent to Kount, not the customer’s device data. This will cause order linking to occur and in time will elevate the score of all orders associated with the persona.
