@@ -44,3 +44,6 @@ There are two different methods for receiving phone orders.
 2. If the customer service agents navigate to the same page as the customer (iframe data is collected): don't perform the redirect to the Kount Data Collector service, just post Call Center Orders as a Mode=Q; hard code the IP address specifically to 10.0.0.1.
  
 In any of the above circumstances, if the email address is not provided to the agents, the agents will need to input noemail@Kount.com as the email address in order to prevent linking.
+
+## Next Step
+- [[ Session-related-parameters]]
