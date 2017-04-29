@@ -26,5 +26,6 @@
       * [[ Requirements | Data-collector#requirements ]]
       * [[ Sample Code | Data-collector#sample-code ]]
       * [[ Phone to web order submissions| Data-collector#phone-to-web-order-submissions ]]
+      * [[ Data Collector FAQ and Troubleshooting | Data-Collector-FAQ-and-Troubleshooting ]]
    * [[ Session related parameters | Session-related-parameters ]]
 * [[ Troubleshooting | Troubleshooting ]]
