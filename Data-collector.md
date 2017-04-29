@@ -30,7 +30,7 @@ The following code examples demonstrate various ways to code for the data collec
  
 **DISCLAIMER:** All of the code presented in this document is for example purposes only. Any production implementation performed by the customer should follow all internal code quality standards of the customer’s organization including security review.
 
-*Session Creation Code example*
+**Session Creation Code example**
 ```php
 <?php
 $sess = session_id();
@@ -47,7 +47,7 @@ if (!$sess) {
 ?>
 ```
  
-*HTML iframe example*
+**HTML iframe example**
  
 Requirements – The iframe has a minimum width=1 and height=1
 
