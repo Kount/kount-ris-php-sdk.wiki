@@ -19,4 +19,4 @@
       * [[ Optional Parameters | Requests-and-their-parameters#optional-parameters ]]
       * [[ User-defined Fields | Requests-and-their-parameters#user-defined-fields ]]
 * [[ Supported payment types | List-of-Payment-types ]]
-* [[ Supported payment encryption options | Requests and their parameters#encryption-options ]]
+* [[ Supported payment encryption options | Encryption-options ]]
