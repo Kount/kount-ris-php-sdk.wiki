@@ -26,7 +26,9 @@ The following sequence describes the Data Collector process:
     * If the path or image requires change by the merchant subsequent to moving into production, Kount must be notified of the new path or filename to avoid possible failure.
 
 ### Sample code
-//TODO
+The following code examples demonstrate various ways to code for the data collector. Additional details can be found in the [[ FAQ and Troubleshooting | Data-Collector-FAQ-and-Troubleshooting ]] section.
+ 
+DISCLAIMER: All of the code presented in this document is for example purposes only. Any production implementation performed by the customer should follow all internal code quality standards of the customer’s organization including security review.
 
 ### Phone-to-Web order submissions
 
