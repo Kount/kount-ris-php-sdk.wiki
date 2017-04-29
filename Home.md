@@ -1,4 +1,5 @@
-__Welcome to the Kount-ris-php-sdk Wiki__.
+[[images/kount-logo.png]]  
+**Welcome to the Kount RIS Java SDK wiki!**
 
 In this wiki, we will talk about installing, checking out samples, setting up different configurations, and more advanced settings in our SDK. This documentation is specific to SDK uses only.
 
