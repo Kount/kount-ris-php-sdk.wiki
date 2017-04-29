@@ -24,3 +24,5 @@ The following sequence describes the Data Collector process:
 3. Merchant supplies static image URL to Kount.
     * The static image can be an image that is currently being displayed on the page or Kount can provide an image if desired.
     * If the path or image requires change by the merchant subsequent to moving into production, Kount must be notified of the new path or filename to avoid possible failure.
+
+### Sample code
