@@ -28,7 +28,7 @@ The following sequence describes the Data Collector process:
 ### Sample code
 The following code examples demonstrate various ways to code for the data collector. Additional details can be found in the [[ FAQ and Troubleshooting | Data-Collector-FAQ-and-Troubleshooting ]] section.
  
-DISCLAIMER: All of the code presented in this document is for example purposes only. Any production implementation performed by the customer should follow all internal code quality standards of the customer’s organization including security review.
+**DISCLAIMER:** All of the code presented in this document is for example purposes only. Any production implementation performed by the customer should follow all internal code quality standards of the customer’s organization including security review.
 
 ### Phone-to-Web order submissions
 
