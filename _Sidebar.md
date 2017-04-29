@@ -13,6 +13,6 @@
 
 **Advanced documentation**
 * [[ Documentation | Documentation ]]
-   * [[ Request types | Request types]]
-   * [[ Supported payment types | List of Payment types ]]
-   * [[ Supported payment encryption options | Encryption options ]]
+   * [[ Requests and their parameters | Request types]]
+      * [[ Supported payment types | Request types#List of Payment types ]]
+      * [[ Supported payment encryption options | Request types#Encryption options ]]
