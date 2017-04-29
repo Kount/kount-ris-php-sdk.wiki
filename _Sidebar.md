@@ -20,3 +20,4 @@
       * [[ User-defined Fields | Requests-and-their-parameters#user-defined-fields ]]
    * [[ Supported payment types | List-of-Payment-types ]]
    * [[ Supported payment encryption options | Encryption-options ]]
+   * [[ Data Collector | Data-collector ]]
