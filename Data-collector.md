@@ -31,6 +31,7 @@ The following code examples demonstrate various ways to code for the data collec
 **DISCLAIMER:** All of the code presented in this document is for example purposes only. Any production implementation performed by the customer should follow all internal code quality standards of the customer’s organization including security review.
 
 *Session Creation Code example*
+```php
 <?php
 $sess = session_id();
 if (!$sess) {
@@ -44,15 +45,18 @@ if (!$sess) {
 // http://us2.php.net/session_start
 // http://us2.php.net/session_id
 ?>
+```
  
 *HTML iframe example*
  
 Requirements – The iframe has a minimum width=1 and height=1
- 
+
+```php 
 <iframe width=1 height=1 frameborder=0 scrolling=no src=https://MERCHANT_URL/logo.htm?
     m=merchantId&s=sessionId>
     <img width=1 height=1 src=https://MERCHANT_URL/logo.gif?m=merc...Id&s=sessionId>
 </iframe>
+```
 
 ### Phone-to-Web order submissions
 
