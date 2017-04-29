@@ -14,5 +14,6 @@
 **Advanced documentation**
 * [[ Documentation | Documentation ]]
    * [[ Requests and their parameters | Request types]]
+      * [[ Required types | Request types#List of Payment types ]]
       * [[ Supported payment types | Request types#List of Payment types ]]
       * [[ Supported payment encryption options | Request types#Encryption options ]]
