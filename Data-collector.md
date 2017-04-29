@@ -26,3 +26,21 @@ The following sequence describes the Data Collector process:
     * If the path or image requires change by the merchant subsequent to moving into production, Kount must be notified of the new path or filename to avoid possible failure.
 
 ### Sample code
+//TODO
+
+### Phone-to-Web order submissions
+
+When a merchant submits phone orders via the same web page interface as a customer, the data regarding the merchant’s device is being sent to Kount, not the customer’s device data. This will cause order linking to occur and in time will elevate the score of all orders associated with the persona.
+ 
+> :warning: Linking will also occur if the browser session ID is used as the transaction session ID and
+multiple orders are submitted from within the same browser session without closing the browser. To
+avoid this type of linking, the browser session ID could be incremented appending the UNIX timestamp,
+choose a different methodology for creating the session ID, or agents must close the browser between
+orders to ensure a new session has been created.
+ 
+There are two different methods for receiving phone orders.
+ 
+1. If the customer service agents navigate to a separate order entry page that does not collect iframe data: Call Center/Phone Orders will be posted as a Mode=P; hard code the IP address specifically to 10.0.0.1 and provide the phone number within the ANID field (if no phone number is available, pass 0123456789 hard coded).
+2. If the customer service agents navigate to the same page as the customer (iframe data is collected): don't perform the redirect to the Kount Data Collector service, just post Call Center Orders as a Mode=Q; hard code the IP address specifically to 10.0.0.1.
+ 
+In any of the above circumstances, if the email address is not provided to the agents, the agents will need to input noemail@Kount.com as the email address in order to prevent linking.
