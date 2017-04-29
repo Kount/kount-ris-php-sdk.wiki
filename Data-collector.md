@@ -2,7 +2,7 @@
 
 The Data Collector process can be used to obtain data related to the device initiating the customer transaction. This process is transparent to the customer and sub second. The data collected is used in conjunction with the RIS data.
 
-![data-collector](https://github.com/Kount/kount-ris-java-php/wiki/images/data-collector.png)
+[https://github.com/Kount/kount-ris-java-sdk/wiki/images/data-collector.png]
 
 The following sequence describes the Data Collector process:
 1. Customer browses to merchant order form page containing Data Collector code
