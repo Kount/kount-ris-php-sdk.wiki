@@ -10,3 +10,7 @@ Requirements for the parameter value are:
 
 * `TRAN` parameter
 The `TRAN` parameter is required for `Update` calls to Kount RIS. Its value is created by Kount and is returned within the `Response` object for the first RIS `Inquiry`. For all subsequent events, modifying this particular customer order, the 'TRAN` parameter should be set to the Kount-created value.
+
+
+## Next Step
+- [[ Troubleshooting ]]
