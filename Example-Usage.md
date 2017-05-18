@@ -37,7 +37,9 @@ The following is sample code that illustrates these steps:
    
     // additional optional setters..
     // setGender value can be either "M" or "F"
+
     $inquiry->setGender("M");
+    $inquiry->setDateOfBirth("2017-03-12");
 
     $response = $inquiry->getResponse();
     // optional getter
