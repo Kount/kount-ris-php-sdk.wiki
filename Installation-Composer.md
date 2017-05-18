@@ -11,4 +11,4 @@ Instructions on how to install Kount PHP SDK with Composer.
     $ cd project
     ```
 
-3. TODO(will be able to fill this in once I enable the installation with Composer)
+3. Execute composer require "kount/rest-api-sdk-php:*" on command line. Replace composer with composer.phar if required. It should show something like this:
