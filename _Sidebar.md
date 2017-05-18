@@ -10,7 +10,7 @@
 * [[ Include PHP SDK | Include PHP SDK ]]
 * [[ Add settings Configuration | Add-Settings-Configuration ]]
 * [[ Example Usage | Example-Usage ]]
-* [[ Response description | Response-desrcription ]]
+* [[ Response description | Response-description ]]
 
 **Advanced documentation**
 * [[ Documentation | Documentation ]]
