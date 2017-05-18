@@ -16,7 +16,7 @@ The following is sample code that illustrates these steps:
    // RIS request --- requires curl support enabled in PHP
    // php_mbstring support enabled in your php.ini file
 
-  include 'Kount/Ris/Request/Inquiry.php';
+  include '/path/to/sdk/autoload.php'
 
   // Minimal RIS inquiry example:
   try {
@@ -29,17 +29,13 @@ The following is sample code that illustrates these steps:
     $inquiry->setEmail('test@kount.com');
     $inquiry->setIpAddress('192.168.0.21');
     $inquiry->setMack('Y');
-    $inquiry->setWebsite("SITE-1");
+    $inquiry->setWebsite("DEFAULT");
     $cart = array();
     $cart[] = new Kount_Ris_Data_CartItem("TV", "LZG-123", "32-inch LCD", 1, 129999);
     $inquiry->setCart($cart);
     $inquiry->setAuth('A');
-    // Setting user defined fields example
-    $inquiry->setUserDefinedField("label", "value");
-
-    // additional optional setters...
-
-    $inquiry->setDateOfBirth("YYYY-MM-DD");
+   
+    // additional optional setters..
     // setGender value can be either "M" or "F"
     $inquiry->setGender("M");
 
