@@ -8,3 +8,7 @@ There are two ways to install PHP SDK. One using composer as your dependency man
 
 - PHP 5.5 or above
 - [curl](http://php.net/manual/en/book.curl.php), [json](http://php.net/manual/en/book.json.php), [openssl](http://php.net/manual/en/book.openssl.php), [php-mbsting](http://php.net/manual/en/book.mbstring.php), [php-xml](http://php.net/manual/en/xml.installation.php) extensions must be enabled
+
+---
+## Next Step
+- [[Installation | Installation]]
