@@ -13,7 +13,8 @@ If you want to generate documentation in stylized html-formatted style, covering
 If for some reason the command above doesn't work, you can do it manually by executing this command:  
 ```php
   vendor/bin/phpdoc -d src/ -t phpdocs/
-``` 
+```
+4.  Once the command executes you can access the newly generated documentation by opening in a browser the index.html file found in **path-to-phpsdk/sdkphp/phpdocs/index.html**  
 
 ---
 ## Next Step
