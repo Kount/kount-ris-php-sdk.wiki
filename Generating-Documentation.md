@@ -7,8 +7,9 @@ If you want to generate documentation in stylized html-formatted style, covering
 3. Once you have the phpDocumentor package added to the vendor folder you can generate html documentation by executing the following command:  
 ```php  
   phpdoc 
+  //This will reference the **phpdoc.dist.xml** file in the root of the directory.  
 ``` 
-This will reference the **phpdoc.dist.xml** file in the root of the directory.  
+
 If for some reason the command above doesn't work, you can do it manually by executing this command:  
 ```php
   vendor/bin/phpdoc -d src/ -t phpdocs/
