@@ -2,7 +2,7 @@
 
 If you want to run the tests in tests directory in the root of the PHP-SDK, there a few steps you need to take.
 
-1. You need to have Composer installed.
+1. You need to have [Composer](https://getcomposer.org/) installed.
 2. Then run 'composer install' command in the root directory of the PHP-SDK, where the composer.json is located. This will create the vendor folder and in it you will have all of the packages listed in composer.json, currently phpdocumentor, phpunit with their respective versions.
 3. You need the [phpunit](https://phpunit.de/) framework in order to execute the tests. If you want to execute the integration tests, you can do that  with the following command, that will execute only the tests found in "path-to-php-sdk/sdkphp/tests/Kount/Ris/integration":  
 **phpunit --configuration phpunit.integration.xml**  
