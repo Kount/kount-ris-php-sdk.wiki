@@ -16,5 +16,5 @@ If for some reason the command above doesn't work, you can do it manually by exe
 ``` 
 
 ---
-##**** Next Step
-- [[Start using t****he PHP-SDK | Include-PHP-SDK]]
+## Next Step
+- [[Start using the PHP-SDK | Include-PHP-SDK]]
