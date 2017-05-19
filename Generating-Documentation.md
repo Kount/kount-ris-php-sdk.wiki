@@ -3,4 +3,4 @@
 
 ---
 ## Next Step
-- [[Generating Documentation | Generating-Documentation]]
+- [[Start using the PHP-SDK | Include-PHP-SDK]]
