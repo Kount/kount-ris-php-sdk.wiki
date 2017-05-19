@@ -11,4 +11,4 @@ There are two ways to install PHP SDK. One using composer as your dependency man
 
 ---
 ## Next Step
-- [[Installation | Installation-Composer]]
+- [[Installation with Composer | Installation-Composer]]
