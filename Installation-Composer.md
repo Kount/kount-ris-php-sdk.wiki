@@ -15,4 +15,4 @@ Instructions on how to install Kount PHP SDK with Composer.
 
 ---
 ## Next Step
-- [[Direct Download Installation| Installation]]
+- [[Direct Download Installation| Installation-Direct-Download]]
