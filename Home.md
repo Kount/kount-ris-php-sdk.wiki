@@ -1,4 +1,7 @@
-[[https://github.com/Kount/Kount.github.io/blob/master/img/logo.png]]  
+[[https://github.com/Kount/Kount.github.io/blob/master/img/logo.png]]    
+
+[![Build Status](https://travis-ci.org/adamculp/api-consumer.svg?branch=master)](https://travis-ci.org/adamculp/api-consumer)
+
 **Welcome to the Kount RIS PHP SDK wiki!**
 
 In this wiki, we will talk about installing, checking out samples, setting up different configurations, and more advanced settings in our SDK. This documentation is specific to SDK uses only.
