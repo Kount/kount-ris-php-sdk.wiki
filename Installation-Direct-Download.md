@@ -16,4 +16,4 @@ cd project
 
 ---
 ## Next Step
-- [[Running tests | Installation-Composer]]
+- [[Running tests | Running-tests]]
