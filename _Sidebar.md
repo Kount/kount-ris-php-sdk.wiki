@@ -5,7 +5,7 @@
 * [[ Installation ]]
     * [[ Composer | Installation-Composer ]]
     * [[ Direct Download | Installation-Direct-Download ]]
-* [[ Running tests ]]
+* [[ Running tests | Running-tests ]]
 
 **Using Our SDK**
 * [[ Include PHP SDK | Include PHP SDK ]]
