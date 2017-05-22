@@ -16,7 +16,7 @@ The following is sample code that illustrates these steps:
    // RIS request --- requires curl support enabled in PHP
    // php_mbstring support enabled in your php.ini file
 
-  include '/path/to/sdk/autoload.php'
+  include '\path\to\sdk\autoload.php';
 
   // Minimal RIS inquiry example:
   try {
@@ -45,7 +45,7 @@ The following is sample code that illustrates these steps:
     // optional getter
     $warnings = $response->getWarnings();
 
-    print $response;
+    print_r($response);
 
     $score = $response->getScore();
     $auto = $response->getAuto();
