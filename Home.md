@@ -1,4 +1,7 @@
-[[https://github.com/Kount/Kount.github.io/blob/master/img/logo.png]]  
+[[https://github.com/Kount/Kount.github.io/blob/master/img/logo.png]]    
+
+[![Build Status](https://travis-ci.org/preslav-anev/test-ris-php-sdk.svg?branch=master)](https://travis-ci.org/preslav-anev/test-ris-php-sdk)
+
 **Welcome to the Kount RIS PHP SDK wiki!**
 
 In this wiki, we will talk about installing, checking out samples, setting up different configurations, and more advanced settings in our SDK. This documentation is specific to SDK uses only.
@@ -10,7 +13,7 @@ Our **Kount-PHP-SDK Page** includes all documentation related to PHP SDK. Everyt
 - [[ Installing the SDK  | Installation ]]
 
 ## Latest Updates
-- Version 6.5.0, MM/DD/YY
+- Version 6.5.0, 05/29/2017
    - SALT phrase configurable as a settings variable
 - Version 6.4.2, 04/07/2017
    - Downgrading phpunit version in composer.json from 5.7 to 4.8. PHP 5.5.9 isn't supported with newer versions of 

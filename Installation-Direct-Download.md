@@ -11,4 +11,9 @@ cd project
 ```
 2. Unzip, and copy directory to your project location
 3. This is how your directory structure would look like
+[[ images/File Structure.png ]]
 
+
+---
+## Next Step
+- [[Running tests | Running-tests]]

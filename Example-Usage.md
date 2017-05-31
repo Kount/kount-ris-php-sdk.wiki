@@ -16,7 +16,7 @@ The following is sample code that illustrates these steps:
    // RIS request --- requires curl support enabled in PHP
    // php_mbstring support enabled in your php.ini file
 
-  include '/path/to/sdk/autoload.php'
+  include '\path\to\sdk\autoload.php';
 
   // Minimal RIS inquiry example:
   try {
@@ -37,13 +37,15 @@ The following is sample code that illustrates these steps:
    
     // additional optional setters..
     // setGender value can be either "M" or "F"
+
     $inquiry->setGender("M");
+    $inquiry->setDateOfBirth("2017-03-12");
 
     $response = $inquiry->getResponse();
     // optional getter
     $warnings = $response->getWarnings();
 
-    print $response;
+    print_r($response);
 
     $score = $response->getScore();
     $auto = $response->getAuto();
