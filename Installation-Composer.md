@@ -14,8 +14,8 @@ Instructions on how to install Kount PHP SDK with Composer.
 3. Execute **"composer require kount/kount-ris-php-sdk:*"** on command line. Replace composer with composer.phar if required. It should show something like this:
 ```php
 $ composer require kount/kount-ris-php-sdk:*
-# Output: 
 
+# Output: 
 ./composer.json has been created
 Loading composer repositories with package information
 Updating dependencies (including require-dev)
