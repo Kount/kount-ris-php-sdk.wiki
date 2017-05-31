@@ -11,7 +11,7 @@ Instructions on how to install Kount PHP SDK with Composer.
     $ cd project
     ```
 
-3. **This is not available at the moment, will be shortly.** Execute **"composer require kount/kount-ris-php-sdk"** on command line. Replace composer with composer.phar if required. It should show something like this:
+3. Execute **"composer require kount/kount-ris-php-sdk:*"** on command line. Replace composer with composer.phar if required. It should show something like this:
 [[ images/Composer-structure_fixed.png ]]
 ---
 ## Next Step
