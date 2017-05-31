@@ -1,6 +1,6 @@
 [[https://github.com/Kount/Kount.github.io/blob/master/img/logo.png]]    
 
-[![Build Status](https://travis-ci.org/preslav-anev/test-ris-php-sdk.svg?branch=master)](https://travis-ci.org/preslav-anev/test-ris-php-sdk)
+[![Build Status](https://travis-ci.org/Kount/kount-ris-php-sdk.svg?branch=master)](https://travis-ci.org/preslav-anev/test-ris-php-sdk)
 
 **Welcome to the Kount RIS PHP SDK wiki!**
 
