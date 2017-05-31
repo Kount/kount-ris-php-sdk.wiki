@@ -25,7 +25,7 @@ Writing lock file
 Generating autoload files
 
 ```
-4. This is how your directory structure would look like. That's it. You have Kount PHP SDK installed.
+4. This is how your directory structure would look like. That's it. You have Kount PHP SDK installed.  
 [[ images/Composer-structure_fixed.png ]]
 ---
 ## Next Step
