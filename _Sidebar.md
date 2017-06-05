@@ -13,6 +13,7 @@
 * [[ Add settings Configuration | Add-Settings-Configuration ]]
 * [[ Example Usage | Example-Usage ]]
 * [[ Response description | Response-description ]]
+* [[ Logging | Logging ]]
 
 **Advanced documentation**
 * [[ Documentation | Documentation ]]
