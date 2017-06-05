@@ -6,4 +6,4 @@ If Kount [[Data Collector]] was used to collect customer information, the `KAPT`
 
 
 ## Next Step
-- [[ Documentation ]]
+- [[ Logging ]]
