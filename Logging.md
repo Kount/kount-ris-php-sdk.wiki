@@ -25,4 +25,15 @@ SIMPLE_LOG_PATH=C:\logFile
 # Default value is OFF. Can be set to ON which will enable the logging when creating a RIS Request to Kount.
 SIMPLE_LOG_RIS_METRICS=ON
 ```
+## Configurations
+
+* LOGGER
+
+* SIMPLE_LOG_LEVEL
+
+* SIMPLE_LOG_FILE
+
+* SIMPLE_LOG_PATH
+
+* SIMPLE_LOG_RIS_METRICS
 
