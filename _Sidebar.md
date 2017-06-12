@@ -5,7 +5,6 @@
 * [[ Installation ]]
     * [[ Composer | Installation-Composer ]]
     * [[ Direct Download | Installation-Direct-Download ]]
-* [[ Running tests | Running-tests ]]
 * [[ Generating Documentation | Generating-Documentation]]
 
 **Using Our SDK**
@@ -13,6 +12,7 @@
 * [[ Add settings Configuration | Add-Settings-Configuration ]]
 * [[ Example Usage | Example-Usage ]]
 * [[ Response description | Response-description ]]
+* [[ Running tests | Running-tests ]]
 * [[ Logging | Logging ]]
 
 **Advanced documentation**
