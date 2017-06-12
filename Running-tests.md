@@ -16,6 +16,16 @@ If you want to execute other tests you can use the other phpunit configuration f
   phpunit --configuration phpunit.xml
 ```
 
+The two commands above are to be executed like that only when phpunit is added to your system PATH and it's available globally on your machine.
+
+If you don't want to bother with doing that here is how to run tests without having phpunit globally accessable: 
+
+``` php
+
+vendor/bin/phpunit --configuration phpunit.integration.xml  
+
+```
+
 ---
 ## Next Step
 - [[Generating Documentation | Generating-Documentation]]
