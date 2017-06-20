@@ -5,7 +5,7 @@ a RIS request. The file is located in the zip SDK package hierarchy at the
 following path:
 
 ```php
- sdkphp/
+ kount-ris-php-sdk/
    --src/
       --settings.ini
 ```
