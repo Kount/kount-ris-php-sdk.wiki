@@ -5,9 +5,11 @@ Once you have completed the [[Installation]], we could make the first call. To w
 ### Install SDK's dependencies.
 Before including the Kount php sdk to your app you need to install it's dependencies.  
 * **Using direct download**  
-   Once you download the php sdk, you need to access it's root directory(where the composer.json file is located) and  
+   Once you've download and saved the php sdk in a folder in your app's directory, you need to access it's root directory(where the composer.json file is located) and  
    run the following command:
    ```php
+      $ cd your-folder
+      // this folder should contain the php sdk
       $ composer install
    ```
 * **Using Composer installation**       
