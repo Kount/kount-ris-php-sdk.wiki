@@ -13,6 +13,11 @@ Our **Kount-PHP-SDK Page** includes all documentation related to PHP SDK. Everyt
 - [[ Installing the SDK  | Installation ]]
 
 ## Latest Updates
+- Version 6.5.1, 06/23/2017
+   - Added a custom http header to the RIS call.
+   - Integrated the full list of payment types into the sdk. [Full list here.](https://api.test.kount.net/rpc/support/payments.html)
+   - Added option for client-side metrics and thus improved the overall logging.
+
 - Version 6.5.0, 05/29/2017
    - SALT phrase configurable as a settings variable
 - Version 6.4.2, 04/07/2017
