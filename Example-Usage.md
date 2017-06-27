@@ -15,8 +15,14 @@ The following is sample code that illustrates these steps:
 
    // RIS request --- requires curl support enabled in PHP
    // php_mbstring support enabled in your php.ini file
+  
+  // If using Direct Download
+  require __DIR__ . 'path-to-sdk/src/autoload.php';
 
-  include '\path\to\sdk\autoload.php';
+  //  OR
+
+  // If using Composer installation
+  require __DIR__ . './vendor/autoload.php';
 
   // Minimal RIS inquiry example:
   try {
