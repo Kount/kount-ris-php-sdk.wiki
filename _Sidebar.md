@@ -32,7 +32,7 @@
       * [[ Namespace & ka.ClientSDK| Data-collector#namespace--kaclientsdk-object ]]
       * [[ Code Example| Data-collector#code-example ]]
       * [[ Alternative Examples | Data-collector#alternative-integration-examples ]]
-      * [[ SDK for Native Mobile Apps | Data-collector#sdk-for-native-mobile-apps ]]
+      * [[ SDK for Native Mobile Apps | Data-collector#sdk-for-native-mobile-apps-ios-and-android ]]
       * [[ Data Collector FAQ and Troubleshooting | Data-Collector-FAQ-and-Troubleshooting ]]
    * [[ Session related parameters | Session-related-parameters ]]
 * [[ Troubleshooting | Troubleshooting ]]
