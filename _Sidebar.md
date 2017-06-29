@@ -31,7 +31,7 @@
       * [[ Creating the Kaxsdc Class| Data-collector#creating-the-kaxsdc-class-responsible-for-triggering-data-collection ]]
       * [[ Namespace & ka.ClientSDK| Data-collector#namespace--kaclientsdk-object ]]
       * [[ Code Example| Data-collector#code-example ]]
-      * [[ Alternative Examples | Data-collector#alternative-examples ]]
+      * [[ Alternative Examples | Data-collector#alternative-integration-example ]]
       * [[ SDK for Native Mobile Apps | Data-collector#sdk-for-native-mobile-apps ]]
       * [[ Data Collector FAQ and Troubleshooting | Data-Collector-FAQ-and-Troubleshooting ]]
    * [[ Session related parameters | Session-related-parameters ]]
