@@ -24,7 +24,7 @@
       * [[ User-defined Fields | Requests-and-their-parameters#user-defined-fields ]]
    * [[ Supported payment types | List-of-Payment-types ]]
    * [[ Supported payment encryption options | Encryption-options ]]
-   * [[ Data Collector | Kount-Data-collector ]]
+   * [[ Kount Data Collector | Kount-Data-collector ]]
       * [[ Data Collector| Kount-Data-collector#data-collector ]]
       * [[ Session Id | Kount-Data-collector#session-id-discussion ]]
       * [[ Web Clients or Browser | Kount-Data-collector#web-clients-or-browser ]]
