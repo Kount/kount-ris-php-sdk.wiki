@@ -33,6 +33,6 @@
       * [[ Code Example| Kount-Data-collector#code-example ]]
       * [[ Alternative Examples | Kount-Data-collector#alternative-integration-examples ]]
       * [[ SDK for Native Mobile Apps | Kount-Data-collector#sdk-for-native-mobile-apps-ios-and-android ]]
-      * [[ Data Collector FAQ and Troubleshooting | Kount-Data-collector-FAQ-and-Troubleshooting ]]
+      * [[ Data Collector FAQ and Troubleshooting | Data-Collector-FAQ-and-Troubleshooting ]]
    * [[ Session related parameters | Session-related-parameters ]]
 * [[ Troubleshooting | Troubleshooting ]]
