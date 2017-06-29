@@ -97,7 +97,7 @@ Available methods in the ka.ClientSDK object:
    </body>
 </html>
 ```
-#### Alternative Integration Example
+#### Alternative Integration Examples
  
 For maximum efficiency in data collection, initiating data collection when the body loads is best. However, if your use-case demands that data collection is initiated by a different event, then this example may be helpful.
 
