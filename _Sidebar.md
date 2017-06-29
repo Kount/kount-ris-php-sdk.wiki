@@ -28,7 +28,7 @@
       * [[ Data Collector| Data-collector#data-collector ]]
       * [[ Session Id | Data-collector#session-id-discussion ]]
       * [[ Web Clients or Browser | Data-collector#web-clients-or-browser ]]
-      * [[ Creating the Kaxsdc Class| Data-collector#creating-the-kaxsdc-class ]]
+      * [[ Creating the Kaxsdc Class| Data-collector#creating-the-kaxsdc-class-responsible-for-triggering-data-collection ]]
       * [[ Namespace & ka.ClientSDK| Data-collector#namespace-ka.ClientSDK ]]
       * [[ Code Example| Data-collector#code-example ]]
       * [[ Alternative Examples | Data-collector#alternative-examples ]]
