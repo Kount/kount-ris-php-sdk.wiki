@@ -10,7 +10,7 @@
 **Using Our SDK**
 * [[ Include PHP SDK | Include PHP SDK ]]
 * [[ Add settings Configuration | Add-Settings-Configuration ]]
-    * [[ Custom configuration | Add-Settings-Configuration#custom-configuration ]]
+    * [[ Custom Settings| Add-Settings-Configuration#custom-settings ]]
 * [[ Example Usage | Example-Usage ]]
 * [[ Response description | Response-description ]]
 * [[ Running tests | Running-tests ]]
