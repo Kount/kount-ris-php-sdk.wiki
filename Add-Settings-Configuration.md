@@ -20,7 +20,8 @@ following path:
   SALT_PHRASE = hashing salt phrase used to encrypt sensitive data
 ```
 
-### Custom configuration
+### Custom Settings
+You can also opt for custom configuration. That ca 
 
 ## Next Step
 - [[ Example Usage ]]
