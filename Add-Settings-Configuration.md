@@ -33,7 +33,7 @@ $customPathToSettingsFile = 'absolute-path-to-settings-file/customSettings.ini';
 // the settings file can be a .ini file or a .txt file.
 
 $inquiry = new Kount_Ris_Request_Inquiry(Kount_Util_Khash::createKhash($customPath));
-// the Inquiry class will initialize an instance of Kount_Util_Khash and provide the absolute path to the settings file and thus receive the custom settings.
+// the Inquiry class will initialize an instance of Kount_Util_Khash and provide the absolute path for the settings file and thus receive the custom settings.
 ```
 
 If you still wish to use the default src/settings.ini you can call the Kount_Ris_Request_Inquiry directly. And don't worry about supplying a null Khash object as a constructor parameter as it is null-safe and will not cause exceptions or errors.
