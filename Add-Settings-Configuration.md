@@ -30,8 +30,9 @@ The only thing you need to do in order to use your own settings file is to provi
 
 ```php
 $customPathToSettingsFile = 'absolute-path-to-settings-file/customSettings.ini';
-// the settings file can be a .ini file or a .txt file. If you've placed your custom settings 
-// file in the root directory of you e-commerce application you'll just need to provide the name of the settings file.
+// the settings file can be a .ini file or a .txt file. 
+// If you've placed your custom settings file in the root directory of your e-commerce application,
+// you'll just need to provide the name of the settings file.
 // $customPathToSettingsFile = 'customSettings.ini';
 
 $inquiry = new Kount_Ris_Request_Inquiry(Kount_Util_Khash::createKhash($customPath));
