@@ -36,7 +36,7 @@ $customPathToSettingsFile = 'absolute-path-to-settings-file/customSettings.ini';
 // you'll just need to provide the name of the settings file.
 // $customPathToSettingsFile = 'customSettings.ini';
 
-$inquiry = new Kount_Ris_Request_Inquiry(Kount_Util_Khash::createKhash($customPath));
+$inquiry = new Kount_Ris_Request_Inquiry(Kount_Util_Khash::createKhash($customPathToSettingsFile ));
 // the Inquiry class will initialize an instance of Kount_Util_Khash and provide the absolute path for the settings file and thus receive the custom settings.
 ```
 
