@@ -23,7 +23,7 @@ following path:
 ### Custom Settings
 You can also opt for custom settings. That can be achieved by creating your own settings file. This way you can avoid the hassle of having to configure the settings.ini file every time there is an update with the php sdk. 
   
-:information_source: If you decide to go with this option it's highly recommended that you use the full layout and structure with all the keys and values from the original src/settings.ini file. 
+:information_source: If you decide to go with this option it's recommended that you use the full layout and structure with all the keys and values from the original src/settings.ini file. 
 
 The only thing you need to do in order to use your own settings file is to provide the path to Kount_Ris_Request_Inquiry.  
 
