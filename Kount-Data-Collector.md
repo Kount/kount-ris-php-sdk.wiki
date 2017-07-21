@@ -34,6 +34,8 @@ Below is an example where the Data Collector URL is denoted with `DATA_COLLECTOR
 ```
 > :information_source: The `script` tag will not affect the UI with its placement. The `logo.gif` is a 1x1 pixel transparent image served by Kount. This is preset image that is set by Kount within the Data Collection process.
 
+> :information_source: DATA_COLLECTOR can be found at sandbox02.kaxsdc.com for the test environment and prod01.kaxsdc.com for the Production environment.
+
 ### Creating the kaxsdc Class (Responsible for Triggering Data Collection)
  
 The Client Collector SDK data collection process is triggered by the 'load' data-event. This gives the collector the most available time to complete its work.  The collection is bound to the page load event by adding the kaxsdc class and data-event=‘load’ to an HTML element, such as the HTML body or a div. (Code example below.)
