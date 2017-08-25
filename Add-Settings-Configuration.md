@@ -17,7 +17,7 @@ following path:
   URL = URL for RIS calls
   SITE ID = SITE_ID
   API_KEY = a JWT key used for authentication, in favor of the deprecated certificates
-  SALT_PHRASE = hashing salt phrase used to encrypt sensitive data
+  CONFIG_KEY = encrypted config key
 ```
 
 ### Custom Settings
