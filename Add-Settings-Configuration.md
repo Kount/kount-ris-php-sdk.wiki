@@ -17,7 +17,7 @@ following path:
   URL = URL for RIS calls
   SITE ID = SITE_ID
   API_KEY = a JWT key used for authentication, in favor of the deprecated certificates
-  CONFIG_KEY = encrypted config key
+  CONFIG_KEY = an additional configuration key used within the SDK
 ```
 
 ### Custom Settings
