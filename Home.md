@@ -22,7 +22,7 @@ For a complete Kount integration you will need to include the Device Data Collec
    - Added option for client-side metrics and thus improved the overall logging.
 
 - Version 6.5.0, 05/29/2017
-   - SALT phrase configurable as a settings variable
+   - Configuration key as a settings variable
 - Version 6.4.2, 04/07/2017
    - Downgrading phpunit version in composer.json from 5.7 to 4.8. PHP 5.5.9 isn't supported with newer versions of 
      phpunit.
