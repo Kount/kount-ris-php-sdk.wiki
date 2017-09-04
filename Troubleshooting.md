@@ -16,7 +16,7 @@ Here's a list of all used RIS warning and error codes.
 | 221 | `MISSING_EMAL` | The email address was missing |
 | 222 | `MISSING_ANID` | For `MODE = P` RIS inqueries the caller ID is missing |
 | 223 | `MISSING_SITE` | The website identifier that was created in the Agent Web Console (`DEFAULT` is the default website ID) is missing |
-| 231 | `MISSING_PTYP` | The payment type is missing. Refer to the [RIS Payment Types|Payment-types] section for details |
+| 231 | `MISSING_PTYP` | The payment type is missing. Refer to the [[RIS Payment Types|List-of-Payment-types]] section for details |
 | 232 | `MISSING_CARD` | The credit card information is missing |
 | 233 | `MISSING_MICR` | Missing Magnetic Ink Character Recognition string |
 | 234 | `MISSING_PYPL` | The PayPal Payer ID is missing |
@@ -32,7 +32,7 @@ Here's a list of all used RIS warning and error codes.
 | 301 | `BAD_VERS` | The version of Kount supplied by merchant does not fit the four integer parameter |
 | 302 | `BAD_MODE` | The mode type is invalid. Refer to the [RIS Inquiry Service Modes|Request-types-and-Parameters#request-types] section. | 
 | 303 | `BAD_MERC`  | The six digit Merchant ID is malformed or wrong |
-| 304 | `BAD_SESS` | The unique session ID is invalid. Refer to the [Data Collector Requirements|Data-Collector#requirements] for more details |
+| 304 | `BAD_SESS` | The unique session ID is invalid. Refer to the [[Data Collector Session ID|Kount-Data-Collector#session-id-discussion]] for more details |
 | 305 | `BAD_TRAN` | Transaction ID number is malformed |
 | 311 | `BAD_CURR` | The currency was wrong in the RIS submission |
 | 312 | `BAD_TOTL` | The total amount is wrong. `TOTL` is the whole number amount charged to customer |
