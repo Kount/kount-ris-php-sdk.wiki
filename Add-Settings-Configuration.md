@@ -20,7 +20,7 @@ following path:
   CONFIG_KEY = an additional configuration key used within the SDK
 ```
 
-:warning: The CONFIG_KEY needs to be surrounded by single or double quotes and if they(`"`, `'`) are present in the configuration key value they need to be escaped.  
+:warning: The `CONFIG_KEY` needs to be surrounded by single or double quotes and if they(`"`, `'`) are present in the configuration key value they need to be escaped.  
 
 ### Custom Settings
 You can also opt for custom settings. That can be achieved by creating your own settings file. This way you can avoid the hassle of having to configure the settings.ini file every time there is an update with the php sdk. 
