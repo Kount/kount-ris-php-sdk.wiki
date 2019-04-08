@@ -9,7 +9,7 @@ In this wiki, we will talk about installing, checking out samples, setting up di
 Our **Kount-PHP-SDK Page** includes all documentation related to PHP SDK. Everything from SDK Wiki, to Sample Codes, to Releases. Here are a few quick links to get you there faster.
 
 ## Important Prerequisite
-For a complete Kount integration you will need to include the Device Data Collector as well as the RIS post.  It's recommended that you code for the Device Data Collector first.  More information can be found [here](https://github.com/Kount/kount-ris-php-sdk/wiki/Kount-Data-Collector). 
+For a complete Kount integration you will need to include the Device Data Collector as well as the RIS post.  It's recommended that you code for the Device Data Collector first.  More information can be found [here](https://github.com/Kount/Kount.github.io/wiki/Data-Collector). 
 
 ## First Step
 
