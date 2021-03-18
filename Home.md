@@ -1,4 +1,4 @@
-[[https://avatars.githubusercontent.com/u/11275372?s=200&v=4]]    
+![](https://avatars.githubusercontent.com/u/11275372?s=200&v=4)
 
 [![Build Status](https://travis-ci.org/Kount/kount-ris-php-sdk.svg?branch=master)](https://travis-ci.org/preslav-anev/test-ris-php-sdk)
 
