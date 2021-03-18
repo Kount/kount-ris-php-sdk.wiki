@@ -16,6 +16,8 @@ For a complete Kount integration you will need to include the Device Data Collec
 - [[ Installing the SDK  | Installation ]]
 
 ## Latest Updates
+- Version `7.3.5`, **03/18/2021**
+   - Provided support for PHP-8 [Removed the invalid CURL option].  
 - Version `6.5.4`, **08/14/2017**
    - Removed request parameters CCYY(Expiration year) and CCMM(Expiration month) from the PHP SDK.  
 - Version `6.5.3`, **07/17/2017**
